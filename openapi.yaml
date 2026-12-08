@@ -1,4 +1,4 @@
-openapi: 3.0.3
+openapi: 3.1.0
 info:
   title: Operativt uppgiftslager API
   version: 1.0.0
@@ -175,8 +175,7 @@ components:
         - individ
       properties:
         individ:
-          allOf:
-            - $ref: '#/components/schemas/Idtyp'
+          $ref: '#/components/schemas/Idtyp'
           description: Identiteten för den individ vars unassignable uppgifter söks
         statuses:
           type: array
@@ -231,8 +230,7 @@ components:
           format: date
           description: DateTime av när uppgiften skapades i ISO 8601 format
         handlaggar_id:
-          allOf:
-            - $ref: "#/components/schemas/Idtyp"
+          $ref: "#/components/schemas/Idtyp"
           description: Unikt ID för den tilldelade handläggaren
         planerad_till:
           type: string
