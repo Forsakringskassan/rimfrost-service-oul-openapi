@@ -80,7 +80,7 @@ paths:
               schema:
                 $ref: '#/components/schemas/PostUppgifterIndividUnassignableResponse'
         '400':
-          description: Bad request (t.ex. ogiltigt format på id_typ eller id_varde)
+          description: Bad request (t.ex. saknad individ eller ogiltigt format på typId eller varde)
         '403':
           description: Handläggaren saknar behörighet att söka uppgifter för angiven individ
         '500':
@@ -137,7 +137,7 @@ components:
       type: http
       scheme: bearer
       description: >
-        Bearer-token innehållande handläggarens identitet (id_typ och id_varde,
+        Bearer-token innehållande handläggarens identitet (typId och varde,
         t.ex. "kortnummer" och "123456789"). Används av server-sidan för att
         fastställa den anropande handläggarens identitet och team-tillhörighet.
 
@@ -172,15 +172,10 @@ components:
     PostUppgifterIndividUnassignableRequest:
       type: object
       required:
-        - id_typ
-        - id_varde
+        - individ
       properties:
-        id_typ:
-          type: string
-          description: Typ-ID som identifierar vilken typ av individ-identifierare som anges
-        id_varde:
-          type: string
-          description: Värde för individ-identifieraren
+        individ:
+          $ref: '#/components/schemas/Idtyp'
         statuses:
           type: array
           items:
