@@ -1,3 +1,24 @@
+## 3.0.0 (2026-12-09)
+
+### Breaking changes
+
+-  replace id_typ/id_varde with individ Idtyp in individ search body (FKPOC-1597) ([895fe](https://github.com/Forsakringskassan/rimfrost-service-oul-openapi/commit/895fe8a4ebb7907) LisaWedin_Ductus)  
+
+### Features
+
+-  replace id_typ/id_varde with individ Idtyp in individ search body (FKPOC-1597) ([895fe](https://github.com/Forsakringskassan/rimfrost-service-oul-openapi/commit/895fe8a4ebb7907) LisaWedin_Ductus)  
+
+### Bug Fixes
+
+-  åtgärda review-kommentarer (FKPOC-1597) ([7fcfe](https://github.com/Forsakringskassan/rimfrost-service-oul-openapi/commit/7fcfedfd3348f05) LisaWedin_Ductus)  
+-  **deps**  update jackson monorepo ([657e7](https://github.com/Forsakringskassan/rimfrost-service-oul-openapi/commit/657e7d8797121c9) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([8e845](https://github.com/Forsakringskassan/rimfrost-service-oul-openapi/commit/8e84580da16a21a) renovate[bot])  
+### Other changes
+
+
 ## 2.4.1 (2026-11-03)
 
 ### Bug Fixes
